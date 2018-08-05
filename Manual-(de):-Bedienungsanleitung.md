@@ -1,4 +1,5 @@
-# Aufbau
+
+# Elemente und Aufbau des Gerätes
 Elbanquos Kitchentimer besteht aus folgenden Elementen:
 * 8 stellige LED Ziffenanzeige
 * Je Timer eine Status LED
