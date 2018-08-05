@@ -16,7 +16,7 @@ Der Timer befindet sich jetzt im Nachlaufmodus. Die Led des Timers ist wieder au
 * Taster des Timers drücken um die Nachlaufzeit anzuzeigen
 * Taster des Timers drücken und 5 Sekunden halten -> Für den Timer wird kurz "OF angezeigt und der Timer ist danach wieder im Ruhezustand
 
-#Die Anzeige im Detail
+# Die Anzeige im Detail
 Die Zeiten der Timer werden auf dem Display in zwei verschiedene Weisen angezeigt.
 ## Kompakte Darstellung
 In der kompakten Darstellung werden die Zeiten von allen Timern nebeneinander angezeigt. Für jeden Timer sind zwei Ziffern der Anzeige passend zur Position des Tasters und der LED vorgesehen. Die Darstellung ist wie folgt:
