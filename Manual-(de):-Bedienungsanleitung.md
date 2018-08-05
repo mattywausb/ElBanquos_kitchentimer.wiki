@@ -17,7 +17,7 @@ Der Timer befindet sich jetzt im Nachlaufmodus. Die Led des Timers ist wieder au
 * Taster des Timers drücken um die Nachlaufzeit anzuzeigen
 * Taster des Timers drücken und 5 Sekunden halten -> Für den Timer wird kurz "OF angezeigt und der Timer ist danach wieder im Ruhezustand
 
-# Die Anzeige im Detail
+# Die Zeitanzeige im Detail
 Die Zeiten der Timer werden auf dem Display in zwei verschiedene Weisen angezeigt.
 ## Kompakte Darstellung
 In der kompakten Darstellung werden die Zeiten von allen Timern nebeneinander angezeigt. Für jeden Timer sind zwei Ziffern der Anzeige passend zur Position des Tasters und der LED vorgesehen. Die Darstellung ist wie folgt:
@@ -43,7 +43,7 @@ Alle Funktionen werden hier ausgehend vom "Ruhemodus" = Anzeige aller Timer para
 * Taster eines deaktivierten Timers drücken -> für den Timer vorprogrammierte Vorschlagszeit erscheint, Led des Timers blinkts
 * Mit dem Drehregler die Zeit anpassen
 * Timer starten indem man auf den Drehregler drückt oder erneut die Taste des Timers betätigt
-* Option: Drückt man jetzt die Taste eines anderen inaktiven Timers(LED ist dauerhaft aus), wird dieser als Ziel für die eingestellte Zeit ausgewählt(LED blinkt). Ein erneuter Druck auf dessen Taster oder den Drehknopf startet diesen Timer. Der ursprüngich ausgewählte Timer bleibt dann unberührt.
+* Option: Drückt man stattdessen die Taste eines anderen inaktiven Timers (LED ist dauerhaft aus), wird dieser als Ziel für die eingestellte Zeit ausgewählt(LED blinkt). Ein erneuter Druck auf dessen Taster oder den Drehknopf startet diesen Timer. Der ursprüngich ausgewählte Timer bleibt dann unberührt.
 
 ### Variante 2
 * Mit dem Drehregler eine Zeit einstellen
@@ -57,3 +57,10 @@ Wenn ein Timer im Alarmmodus ist, kann dieser deaktiviert werden in dem man
 Dies funktioniert auch, während man einen anderen Timer gerade anschaut oder einstellt.
 
 (to be continued...)
+
+# Referenz zur Status LED der einzelnen Timer
+* LED dauerhaft aus: Der Timer ist bereit eine neue Startzeit entgegen zu nehmen
+* LED dauerhaft an: Der Timer läuft
+* LED blinkt schnell mit pausen: Der Timer hat einen Alarm
+* LED blinkt regeläßig: Der Timer wird gerade angezeigt / eingestellt
+* LED setzt kurz im "Herzryhtmus" aus: Der Timer ist im Pausemodus
