@@ -59,8 +59,8 @@ Dies funktioniert auch, während man einen anderen Timer gerade anschaut oder ei
 (to be continued...)
 
 # Referenz zur Status LED der einzelnen Timer
-* LED dauerhaft aus: Der Timer ist bereit eine neue Startzeit entgegen zu nehmen (deaktiviert oder im Nachlaufmodus)
+* LED dauerhaft aus: Der Timer ist bereit eine neue Startzeit entgegenzunehmen (deaktiviert oder im Nachlaufmodus)
 * LED dauerhaft an: Der Timer läuft
-* LED blinkt schnell mit pausen: Der Timer hat einen Alarm
-* LED blinkt regeläßig: Der Timer wird gerade angezeigt / eingestellt
+* LED blinkt schnell mit kurzen Pausen: Der Timer hat einen Alarm
+* LED blinkt regelmäßig: Der Timer wird gerade angezeigt / eingestellt
 * LED setzt kurz im "Herzryhtmus" aus: Der Timer ist im Pausemodus
