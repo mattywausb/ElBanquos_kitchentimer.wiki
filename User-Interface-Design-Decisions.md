@@ -30,9 +30,23 @@ When designing this for a multi timer clock, the first step has three flavours:
 All methods should be supported and easy to handle.
 
 #Button Assignment
-With one button, dedidacted to every timer an one general encoder, there are 5 possible operations available for every timer.
+With one button, dedidacted to every timer and one general encoder, there are 5 possible operations available for every timer.
 * Timer-button push , long push
 * general encoder movement
 * general encoder push, long push
-When starting the protoype development, it was very fast clear, that the timer-button always has the intituive character of "acknowledgement". Since also pushing the encoder is a general form of acknowledgement.
-(to be continued...)
+Using the timer button to select a timer for setting, checking and alarm acknowledge is very straight foreward.
+
+During protoype testing, it was clear very early, that when changing the timesetting of a timer, both, the timer-button and the general encoder button, have the intuitive character of "acknowledgement".  
+
+At second glance, the character of the buttons varies according to the state of the current operation:
+* timer-button just got pushed to start an operation
+    * immidate next push of timer-button has a "cancel" character
+    * immediate next push of encoder has general meaning 
+* after starting an operation and changed the time value 
+    * immediate next push of timer-button or encoder button has "acknowledge" character
+
+After this was claryfied, there were not many options left to give other operations an easy handling. This is, what seemed most intutitive:
+* deactivate a timer: timer-button very long push, when timer is "in set mode": [Full procedure: "push"+"very long push"]. Since deactivation is nothing you want to do by accident, this is a reasonable complexitiy
+* pause / unpause timer: select-button push, when timer is active and  in "set mode" wihtout any previous modification of the time value [Full procedure: "timer button push"+"Select button push"]
+* cancel current timer entry: long select button push, after timer setting was changed by encoder turn
+* show start time of current timer: long select button push when timer is active and  in "set mode" wihtout any previous modification of the time value 
