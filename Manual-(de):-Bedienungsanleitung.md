@@ -51,6 +51,9 @@ Alle Funktionen werden hier ausgehend vom "Ruhemodus" = Anzeige aller Timer para
 * Mit einem erneuten Druck auf den Taster des Timers oder den Drehregler wird der Timer gestartet.
 * Option: Wird nach der Auswahl des Timers, die Taste eines anderen inaktiven Timers gedrückt, wird dieser als Ziel für die eingestellte Zeit ausgewählt.
 
+Solange noch kein Timer ausgewählt wurde, kann die Eingabe durch langes drücken des Drehreglers abgebrochen werden. 
+Die Eingabe wird ebenfalls abgebrochen, wenn man 15 Sekunden keine Bedienhandlung vornimmt.
+
 ## Timer Restzeit anzeigen
 Um die exakte Restzeit eines Timers anzuzeigen einfach
 * Taster des gewünschten aktiven Timers drücken -> Ausführliche Restzeit (oder die Zeit seit dessen Ablauf) wird angezeigt. Die Timer-Led blinkt.
