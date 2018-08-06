@@ -14,7 +14,8 @@ From this restriction the design with
 * one dedicated button and LED for every timer
 * 8 seven segment LED Displays (devidable into 4 groups=one for every timer)
 * one general encoder+button 
-seems to be the cheapest option. (There are more options, see Article "Interface Variations"
+
+seem to be the cheapest option. (There are more options, see Article "Interface Variations")
 
 # Designing the main workflow
 The main workflow for a timer is: 
@@ -29,7 +30,7 @@ When designing this for a multi timer clock, the first step has three flavours:
 
 All methods should be supported and easy to handle.
 
-# Button Assignment
+# Button "Vocablulary"
 With one button, dedidacted to every timer and one general encoder, there are 5 possible operations available for every timer.
 * Timer-button push , long push
 * general encoder movement
@@ -90,5 +91,9 @@ The following list is the final solution:
     * when no timer is selected: Start "free time selection" using a default value
     * when timer is selected: modify time value 
 
+# Is there a copyright to this design ?
 
+No !
+
+All  insights and decisions leading to the upper concept come from observation of (my own) human behaviour. It is not a big  invention or expensive creative process but the result of some logical conclusions. I believe, that interfaces should never be restrictable in their application. Interfaces are like languages. They should be free, so they can be spread and used by everybody who needs them. 
 
