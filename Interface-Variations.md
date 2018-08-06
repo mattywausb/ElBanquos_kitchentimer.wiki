@@ -16,9 +16,9 @@ Warning: Stick to the concept, that the states of all timers should be readable 
 * Use LCD Matrix as Display (might be not readable from distance or from steep angle)
 * Laser Projection to Kitchen wall
 
-#Sound
+# Sound
 * Timer specific chimes (I am not shure this is really helpful)
 
-#Other
-* Coupling whith smartphone to provide alert 
+# Other
+* Coupling whith smartphone to provide alert when not in the room
 
