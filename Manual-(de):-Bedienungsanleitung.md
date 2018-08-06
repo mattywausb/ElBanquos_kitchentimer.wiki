@@ -11,9 +11,11 @@ Um einen Timer zu aktivieren ist folgendes zu tun
 * Taster eines inaktiven* Timers drücken -> Es wird eine fest vorprogrammierte Laufzeit für diesen Timer vorgeschlagen. Die Led des Timers blinkt.  (*inaktiv=Timer-Led ist dauerhaft aus,auf dem Display leuchtet nur der Dezimalpunkt für den Timer) 
 * Mit dem zentralen Drechknopf die gewünschte Zeit einstellen
 * Zeit mit einem Druck auf den zentralen Drehknopf eingeben -> der Timer startet (Timer-Led leuchtet jetzt dauerhaft, im Display wird die Restzeit auf der Position des Timers angezeigt. Der Dezimalpunkt zu dem Timer blinkt in langen Abständen)
-Erreicht der Timer 0 Sekunden ertönt das Alarmsignal und die Ziffern des Timers blinken mit einem Alarmmuster.
+
+**Erreicht der Timer 0 Sekunden** ertönt das Alarmsignal und die Ziffern des Timers blinken mit einem Alarmmuster.
 Der Alarm kann mit einem Druck auf den Taster des Timers bestätigt werden und wird damit abgeschaltet. Nach 15 Sekunden schaltet sich der Alarm von selbst ab, solange keine andere Bedienhandlung erfolgt. 
-Der Timer befindet sich danach im Nachlaufmodus. Die Timer-Led ist wieder dauerhaft aus und auf dem Display werden  zwei Unterstrichen und ein Dezimalpunkt angezeigt. Mittels des Tasters zum Timer kann die seit dem Alarm verstrichende Zeit angezeigt werden. Um den Timer komplett zu deaktivieren ist folgendes zu tun:
+
+Der Timer befindet sich danach im **Nachlaufmodus**. Die Timer-Led ist wieder dauerhaft aus und auf dem Display wird die, seit dem Alarm verstrichene Zeit, abwechselnd mit "_._" angezeigt. Ab 2 Minuten werden nur noch "_._" angezeigt. Mittels des Tasters zum Timer kann die seit dem Alarm verstrichende Zeit immer noch abgerufen werden. Um den Timer komplett zu deaktivieren ist folgendes zu tun:
 * Taster des Timers drücken um die Nachlaufzeit anzuzeigen
 * Taster des Timers drücken und 5 Sekunden halten -> Für den Timer wird kurz "OF angezeigt und der Timer ist danach wieder im Ruhezustand
 
@@ -53,15 +55,22 @@ Beispiele:
 * 14h22.58 = 14 Stunden, 22 Minuten, 58 Sekunden 
 * 3d 7h29. = 3 Tage, 7 Stunden, 29 Minuten
 
+## Information durch die Timer-LED
+* LED dauerhaft aus: Der Timer ist deaktiviert oder im Nachlaufmods und steht zum setzen einer neuen Startzeit zur Verfügung 
+* LED dauerhaft an: Der Timer läuft
+* LED blinkt schnell mit kurzen Pausen: Der Timer hat einen Alarm
+* LED blinkt regelmäßig: Der Timer wird gerade angezeigt / eingestellt
+* LED setzt kurz im "Herzryhtmus" aus: Der Timer ist im Pausemodus
+
 # Die Funktionen im Einzelnen
-Alle Funktionen werden hier ausgehend von der Hauptanzeige(siehe oben) beschrieben
+Alle Funktionen werden hier ausgehend von der Hauptanzeige(siehe oben) beschrieben. Diese erreicht man im Zweifelsfall immer durch kurzes Warten (15 Sekunden).
 ## Timer Einstellen und Starten
 Anmerkung vorab: Um auch große Zeitintervalle effizient erreichen zu können passt sich der Drehregler situativ an. Dadurch kann nicht für jedes Intervall eine sekundengenaue Einstellung erfolgen (Weitere Details dazu im Anhang "Stufung der Einstellintervalle"). 
 ### Variante 1 
 * Taster eines deaktivierten Timers drücken -> für den Timer vorprogrammierte Vorschlagszeit erscheint,Timer-Led blinkt
 * Mit dem Drehregler die Zeit anpassen
 * Timer starten indem man auf den Drehregler drückt oder erneut die Taste des Timers betätigt
-* Option: Drückt man stattdessen die Taste eines anderen inaktiven Timers (Timer-Led ist dauerhaft aus), wird auf diesen als Ziel für die eingestellte Zeit umgeschaltet. Ein erneuter Druck auf dessen Taster oder den Drehknopf startet diesen Timer. Der ursprüngich ausgewählte Timer bleibt dann unberührt.
+* Option: Drückt man stattdessen die Taste eines anderen inaktiven Timers, wird auf diesen als Ziel für die eingestellte Zeit umgeschaltet. Ein erneuter Druck auf dessen Taster oder den Drehknopf startet diesen Timer. Der ursprüngich ausgewählte Timer bleibt dann unberührt.
 
 Solange noch kein Timer ausgewählt wurde, kann die Eingabe durch langes drücken des Drehreglers abgebrochen werden. 
 Die Eingabe wird ebenfalls abgebrochen, wenn man 15 Sekunden keine Bedienhandlung vornimmt.
@@ -145,9 +154,3 @@ Da bei der Zeitmessung für größere Intervalle eine geringere Genauigkeit akze
 ### Beschleunigung bei schneller Drehung
 Wird der Drehregler sehr schnell gedreht, verdoppelt oder vervierfacht sich der Wert für den jede Raststufe des Reglers. Dieses Verhalten wird durch geringeres Tempo wieder abgeschaltet, so dass nach einem groben Anwählen der Zielzeit eine exakte Positionierung möglich ist.
 
-## Referenz zur Status LED der einzelnen Timer
-* LED dauerhaft aus: Der Timer ist bereit eine neue Startzeit entgegenzunehmen (deaktiviert oder im Nachlaufmodus)
-* LED dauerhaft an: Der Timer läuft
-* LED blinkt schnell mit kurzen Pausen: Der Timer hat einen Alarm
-* LED blinkt regelmäßig: Der Timer wird gerade angezeigt / eingestellt
-* LED setzt kurz im "Herzryhtmus" aus: Der Timer ist im Pausemodus
