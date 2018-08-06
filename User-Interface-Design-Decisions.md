@@ -2,7 +2,7 @@ When creating the kitchen timer there have been a lot of options how to represen
 
 This article describes the main decisions and gives insights about the reasons.
 
-#Overall restrictions
+# Overall restrictions
 The number of Elements to read and interact should be as less as possible to fullfill the followin requirements.
 * State and progress of all timers must be visible at a glance
 * Purpose of dedicated buttons should never change
@@ -16,7 +16,7 @@ From this restriction the design with
 * one general encoder+button 
 seems to be the cheapest option. (There are more options, see Article "Interface Variations"
 
-#Designing the main workflow
+# Designing the main workflow
 The main workflow for a timer is: 
 * select a time
 * start the timer
@@ -29,7 +29,7 @@ When designing this for a multi timer clock, the first step has three flavours:
 
 All methods should be supported and easy to handle.
 
-#Button Assignment
+# Button Assignment
 With one button, dedidacted to every timer and one general encoder, there are 5 possible operations available for every timer.
 * Timer-button push , long push
 * general encoder movement
