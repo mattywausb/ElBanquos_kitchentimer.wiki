@@ -34,19 +34,61 @@ With one button, dedidacted to every timer and one general encoder, there are 5 
 * Timer-button push , long push
 * general encoder movement
 * general encoder push, long push
+
 Using the timer button to select a timer for setting, checking and alarm acknowledge is very straight foreward.
 
-During protoype testing, it was clear very early, that when changing the timesetting of a timer, both, the timer-button and the general encoder button, have the intuitive character of "acknowledgement".  
+During protoype testing, it was clear very early, both, the timer-button and the general encoder button, have the main charakter of "acknowledgement" or "forewarding/modifying in the workflow". So using a simple push of any of these butting for "cancel" signals was no option. 
 
-At second glance, the character of the buttons varies according to the state of the current operation:
+At second glance, the intutive assumption about the character of the buttons varies according to the state of the current operation:
 * timer-button just got pushed to start an operation
     * immidate next push of timer-button has a "cancel" character
     * immediate next push of encoder has general meaning 
-* after starting an operation and changed the time value 
+* Encoder was turned to change a time value 
     * immediate next push of timer-button or encoder button has "acknowledge" character
 
-After this was claryfied, there were not many options left to give other operations an easy handling. This is, what seemed most intutitive:
-* deactivate a timer: timer-button very long push, when timer is "in set mode": [Full procedure: "push"+"very long push"]. Since deactivation is nothing you want to do by accident, this is a reasonable complexitiy
-* pause / unpause timer: select-button push, when timer is active and  in "set mode" wihtout any previous modification of the time value [Full procedure: "timer button push"+"Select button push"]
-* cancel current timer entry: long select button push, after timer setting was changed by encoder turn
-* show start time of current timer: long select button push when timer is active and  in "set mode" wihtout any previous modification of the time value 
+So the main button vocabulary in the concept is:
+* push for both buttons "start/select/modify/enter" 
+* push for timer buttons: "revert just started, switch selection"
+* long for both buttons: : cancel / deactivate  
+* long push for encoder button: alternate display
+
+The following list is the final solution:
+* timer-button short push:
+    * when timer is on _alert_: **acknowledge** alert
+    * when _no_ timer is selected:
+         * when _no time selection_ is in process: 
+             * when timer is not deactivated: **select timer** for showing long time / setting
+             * when timer is deactivated: **begin time selection** for the timer using the preset time of the timer
+         * when a _time selection_ is in process:
+             * when timer is not running: **start** timer with the time
+             * when timer is aleady running: show error information and fall back to selected time
+    * when timer is already selected:
+         * when time was _not changed_: **fall back** to main display
+         * when time was _modfied_ by user: **Start timer** at the selected time, fall back to main display
+    * when other timer was selected:
+         * when time was _not changed_: **select timer** for showing long time 
+         * when time was _changed_:
+             * when timer is not running: **select timer** with selected time 
+             * when timer is running:  show error information and fall back to selected time and previous timer in set mode
+
+* timer-button long push(very long):
+    * when timer was already selected: **deactivate** the timer [Full deactivation procedure: "push timer button "+"very long push of same timer-button"]. This method should prevent accidential deactivation good enough
+
+* encoder-button push:
+    * when _no_ timer is selected: **Nothing**
+    * when timer is selected:
+         * when time is _not changed_ : **toggle hold/no hold**
+         * when time has been _changed_: **Start timer** at the selected time, fall back to main display
+
+* encoder-button long push:
+    * when _no_ timer is selected: **Nothing**
+    * when timer is selected:
+         * when time is _not changed_ : **Show **start time of timer
+         * when time has been _changed_: **Discard** changes and fall back to main display
+
+* encoder-turning:
+    * when no timer is selected: Start "free time selection" using a default value
+    * when timer is selected: modify time value 
+
+
+
