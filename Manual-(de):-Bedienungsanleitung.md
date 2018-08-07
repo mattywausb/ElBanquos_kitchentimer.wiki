@@ -3,7 +3,7 @@
 Elbanquos Kitchentimer besteht aus folgenden Elementen:
 * 8 stellige Ziffenanzeige, je nach Modus 2 Ziffern zu jedem Timer oder für 8 stelliges Informationen 
 * Je Timer ein dedizierter Taster
-* Je Timer eine Status LED (Timer-Led, ggf. in den den Taster integriert)
+* Je Timer eine Status LED (Timer-Led, ggf. je nach Bauart in den den Taster integriert)
 * Zentraler Drehregler mit Druckfunktion
 
 # Schnellstart
